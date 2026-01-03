@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charitha Yarragodala | Web Developer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- HEADER / HERO -->
+<header class="header">
+    <div class="header-content">
+        <img src="chinni.jpg" alt="Charitha Yarragodala">
+        <h1>Charitha Yarragodala</h1>
+        <p class="role">Frontend Developer | Web Developer</p>
+        <p class="location">Kadiri, Andra Prradesh, India</p>
+        <p class="contact">📧 yarragodalacharitha@gmail.com | 📞 +91 6304306952</p>
+    </div>
+</header>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-container">
+
+        <div class="nav-logo">Charitha Yarragodala</div>
+
+        <!-- Hamburger -->
+        <div class="hamburger" id="hamburger">☰</div>
+
+        <!-- Menu -->
+        <div class="nav-menu" id="navMenu">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </div>
+</nav>
+
+<!-- MAIN -->
+<main class="container">
+
+    <!-- ABOUT -->
+    <section id="about" class="card">
+        <h2>Professional Summary</h2>
+        <p>
+            I am currently pursiving 3rd year btech at ksrm clg of engineering. I have strong intrest in <strong>Web Development</strong> I have done some projects  
+            on Full Stack Development like Grocery Delivery Application and Event Calender.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="card">
+        <h2>Core Skills</h2>
+
+        <div class="grid">
+            <div>C language</div>
+            <div> Basics of Python</div>
+            <div>HTML</div>
+            <div>CSS</div>
+            <div>Java Script</div>
+            <div>React JS</div>
+            <div>Java</div>
+            <div>Bsics of DS</div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="card">
+        <h2>Experience</h2>
+
+        <article>
+            <h3>Construction ERP Development</h3>
+            <span>2025 0ct-dec</span>
+            <p>
+                I have completed an internship on web development of Construction ERP.
+                It is user interactive website.
+            </p>
+        </article>
+         <article>
+            <h3>Computer Science And engineering</h3>
+            <span>2018 – 2023</span>
+            <p>
+                Built ETL validation frameworks, optimized SQL,
+                and supported enterprise data warehouses.
+            </p>
+        </article> 
+        
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="card">
+        <h2>Key Projects</h2>
+        <ul>
+            <li><strong>Grocery Application</strong> – HTML, CSS, JS</li>
+            <li><strong>Event Calander And Reminder Notification</strong> – HTML, CSS, JS</li>
+            <li><strong>Construction ERP Dashboard</strong> – HTML, CSS, react js, Node js</li>
+        </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card">
+        <h2>Contact</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea placeholder="Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 Charitha Y | Professional Resume Website</p>
+</footer>
+
+<!-- JAVASCRIPT (Hamburger Toggle) -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const hamburger = document.getElementById("hamburger");
+    const navMenu = document.getElementById("navMenu");
+
+    hamburger.addEventListener("click", () => {
+        navMenu.classList.toggle("show");
+    });
+});
+</script>
+
+</body>
+</html>
